@@ -1,0 +1,334 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #3c3b3b;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #064b32;
+    color: white;
+    padding: 15px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    font-size: 23px;
+}
+
+
+/* NAVIGATION */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #f4c542;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    height: 550px;
+    width: 100%;
+
+    background:
+        linear-gradient(
+            rgba(0, 25, 15, 0.55),
+            rgba(0, 25, 15, 0.55)
+        ),
+        url("school.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-content h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color:#0732a7;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    background-color: white;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+
+/* ACADEMICS AND NEWS */
+
+.academics,
+.news {
+    background-color: #eeeeee;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    width: 280px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #0732a7;
+    margin-bottom: 15px;
+}
+
+
+/* ADMISSIONS */
+
+.admissions {
+    background-color: white;
+}
+
+.admissions p {
+    margin-bottom: 25px;
+}
+
+
+/* CONTACT */
+
+.contact {
+    background-color: #eeeeee;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #0732a7;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .hero-content h2 {
+        font-size: 28px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 40px 20px;
+    }
+
+}
+
+/* =================================
+   HERO TEXT ANIMATIONS
+================================= */
+
+/* Heading slides in from the left */
+
+.slide-left {
+    opacity: 0;
+    animation: slideFromLeft 1.2s ease forwards;
+}
+
+
+/* Paragraph slides in from the right */
+
+.slide-right {
+    opacity: 0;
+    animation: slideFromRight 1.2s ease forwards;
+    animation-delay: 0.5s;
+}
+
+
+/* Button slides up */
+
+.slide-up {
+    opacity: 0;
+    animation: slideFromBottom 1s ease forwards;
+    animation-delay: 1s;
+}
+
+
+/* LEFT ANIMATION */
+
+@keyframes slideFromLeft {
+
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* RIGHT ANIMATION */
+
+@keyframes slideFromRight {
+
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* BOTTOM ANIMATION */
+
+@keyframes slideFromBottom {
+
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
